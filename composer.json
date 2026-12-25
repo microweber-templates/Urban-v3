@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/urban",
+    "description": "Urban — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "urban",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://urban.sites.microweber.page/",
+        "target-dir": "Urban"
+    },
+    "license": "MIT"
+}
