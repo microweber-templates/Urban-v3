@@ -21,7 +21,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
-    <link rel="stylesheet" href="{{ template_asset('css/urban.css') }}?v=1">
+    <link rel="stylesheet" href="{{ template_asset('css/urban.css') }}?v=2">
 </head>
 <body class="Urban">
 
